@@ -22,7 +22,7 @@ requirements:
     - {{ compiler('cxx') }}
     - cmake
     - make  # [unix]
-    - pandoc  # [not ppc64le]
+    - pandoc  # [unix and not ppc64le]
   host:
     - libiconv  # [unix]
     - libogg
